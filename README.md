@@ -1,4 +1,4 @@
-# D-t1ke v0.1.0
+# D-t1ke v0.2.0
 >Лёгкая консольная утилита без внешних зависимостей для быстрой проверки заряда батареи в Linux через `sysfs` — создана для голого TTY и минималистичных WM.
 
 >Lightweight zero-dependency CLI tool to check battery level directly via Linux `sysfs` — built for raw TTY and minimal WMs.
