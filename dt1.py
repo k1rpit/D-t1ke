@@ -5,7 +5,10 @@ from sys import exit
 def main() -> None:
     data_bat = LoolforDataPowerBat()()
     if data_bat:
-        print(f'{BLUE}{UND}Battery level:{END}\t{S_GREEN}{data_bat.strip()}%{END}')
+        print(f'{BLUE}{UND} Capacity level{END}\t{S_GREEN}{data_bat[2].strip()}{END}')
+        print(f'{BLUE}{UND}Battery level:{END}\t{S_GREEN}{data_bat[0].strip()}%{END}')
+        print(f'{BLUE}{UND}Battery status:{END}\t{S_GREEN}{data_bat[1].strip()}{END}')
+        
     else:
         exit()
     
